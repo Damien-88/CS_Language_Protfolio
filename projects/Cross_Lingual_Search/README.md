@@ -762,5 +762,3 @@ Effective cross-lingual systems must model:
 
 By combining transformer embeddings, vector retrieval, and computational linguistic analysis, this system provides an interpretable foundation for multilingual search and future knowledge-based intelligence systems.
 ````
-
-This version is clean Markdown and can be pasted directly into `projects/Cross_Lingual_Search/README.md`.
